@@ -18,7 +18,8 @@ Each study includes:
 - Study03 - MLP & Backpropagation(Basic XOR)
 - Study04 - Image Classification (using MLP)
 - Study05 - Gradient Descent Optimizer (Applying: image Dataset)
-- Study06 – Heuristics in Backpropagation 
+- Study06 – Heuristics in Backpropagation
+- Study07 - CNN-Basics
 
 ##  Topics Covered
 
