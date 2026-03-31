@@ -39,4 +39,3 @@ We implemented:
 ##  Conclusion
 Heuristics significantly improve training efficiency and stability in neural networks.
 
-## 📁 Structure
