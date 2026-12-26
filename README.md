@@ -1,59 +1,20 @@
 # Deep Learning Study Portfolio
 
-This repository documents my structured journey in deep learning, covering core concepts through hands-on experiments, visualizations, and analysis.
+Seven Python notebooks from my deep learning coursework. Start with the XOR notebook to follow a small example of backpropagation before moving to images.
 
-## Objective
-To build a strong foundation in deep learning by implementing and analyzing key concepts step by step.
+| Study | Notebook | Main libraries |
+|---|---|---|
+| 1 | [Basic preprocessing and resizing](Study01/Basic_Preprocessing/notebooks/Basic.ipynb) | NumPy, pandas, Matplotlib, scikit-learn, PyTorch and torchvision |
+| 2 | [Single-layer perceptron](Study02/Single_Layer/notebooks/Single_layer.ipynb) | NumPy and Matplotlib |
+| 3 | [MLP and backpropagation on XOR](Study03/MLP_Backprop/notebooks/MLP_Backprop.ipynb) | NumPy and Matplotlib |
+| 4 | [Room image classification](Study04/Room-classification/notebooks/Room_Classification.ipynb) | Pillow, PyTorch, torchvision, scikit-learn, NumPy and Matplotlib |
+| 5 | [Gradient descent on images](Study05/Gradient-Descent/notebooks/Gradient_Descent.ipynb) | OpenCV, TensorFlow, scikit-learn, NumPy and Matplotlib |
+| 6 | [Backpropagation heuristics](Study06/Heuristics/notebooks/Heuristics_BackProp.ipynb) | PyTorch, scikit-learn, NumPy and Matplotlib |
+| 7 | [CNN basics on MNIST](Study07/CNN-Basic/CNN-BASICs.ipynb) | PyTorch, torchvision, NumPy, Matplotlib and seaborn |
 
-##  Structure
+## Running a notebook
 
-Each study includes:
-- 📓 Notebook (implementation)
-- 📊 Visuals (graphs and results)
-- 📄 README (concept explanation + observations)
-
-## 📂 Studies
-- Study01 - ANN (preprocessing/image resizing)
-- Study02 - Single layer percentron & ANN
-- Study03 - MLP & Backpropagation(Basic XOR)
-- Study04 - Image Classification (using MLP)
-- Study05 - Gradient Descent Optimizer (Applying: image Dataset)
-- Study06 – Heuristics in Backpropagation
-- Study07 - CNN-Basics
-
-##  Topics Covered
-
-- Neural Networks
-- Single layer neural network
-- Forward propagation
-- Backpropagation
-- Image Classification
-- Optimization Techniques
-- Learning Rate Scheduling
-- Heuristics in Training
-
-##  Tech Stack
-
-- Python
-- PyTorch
-- NumPy
-- Matplotlib
-
-##  Goal
-
-To build a complete, well-documented deep learning repository from basics to advanced architectures.
-
----
-
-## Highlights
-
-- Clean and modular code
-- Experiment-based learning
-- Visual comparison of models
-- Real understanding of training behavior
-
----
-
-##  Author
-
-**Osam Sami**
+1. Use a separate working copy so that saving figures leaves the original study outputs intact. Open the notebook in Colab or a Python notebook environment with the libraries listed above.
+2. Studies 1–6 include a Google Drive mount and a personal base directory. In Colab, set that directory to your own study folder. Locally, skip the Colab import and mount, then set `base_path` or `BASE_PATH` to the directory containing the study's `notebooks` folder. Check the remaining input and output paths before running.
+3. For Study 4, keep the three room folders under `dataset`. Study 5 expects local images under `dataset/train`, which is absent from this repository. Review that study as a worked example unless you have matching inputs. Study 7 uses torchvision's MNIST loader.
+4. Run cells in order. The saved figures and notebook outputs describe individual coursework runs. The environment versions are not locked, and the studies do not form a controlled comparison across models.
